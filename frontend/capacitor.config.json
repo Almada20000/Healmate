@@ -1,0 +1,10 @@
+{
+  "appId": "com.healmate.app",
+  "appName": "Healmate",
+  "webDir": "dist",
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#488AFF"
+    }
+  }
+}

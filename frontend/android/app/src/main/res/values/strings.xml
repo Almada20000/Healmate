@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Healmate</string>
+    <string name="title_activity_main">Healmate</string>
+    <string name="package_name">com.healmate.app</string>
+    <string name="custom_url_scheme">com.healmate.app</string>
+</resources>
