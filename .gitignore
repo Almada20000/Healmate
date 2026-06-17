@@ -1,8 +1,8 @@
 node_modules/
-frontend/node_modules/
-frontend/dist/
-backend/venv/
-backend/*.db
-backend/__pycache__/
-backend/routes/__pycache__/
+dist/
+build/
+.gradle/
+android/.gradle/
+android/build/
 .env
+.env.*
